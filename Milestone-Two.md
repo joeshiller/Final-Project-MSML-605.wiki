@@ -1,4 +1,10 @@
-Things we gotta do
+== Step 5.1 - Baseline
+Validation for choosing the threshold, test for final reporting.
+
+For the verifier, larger values indicate more likely same-person pairs.
+
+
+== Things we gotta do
 
 - [ ] Make a way to track runs.
   - [ ] Run 5 times. They've gotta have threshold sweeps (what?) and at least one data-centric change (what?).
