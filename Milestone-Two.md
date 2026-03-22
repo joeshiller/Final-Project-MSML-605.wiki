@@ -3,6 +3,15 @@ Validation for choosing the threshold, test for final reporting.
 
 For the verifier, larger values indicate more likely same-person pairs.
 
+## 5.2 - decide the threshold
+David's best guess is that this threshold is for the model, given the model outputs a similarity score of sorts.
+Then, this threshold turns that similarity score into a binary yes-no dealio.
+
+But, What's the model? Is it just turning the image - of a face - into a vector of the bytes of the colors, then getting a cosine similarity score of those vectors? That doesn't seem right to me (David).
+
+Regardless, we need to choose a threshold-selection rule.
+
+## 5.3 - Improve tracking of runs.
 
 ## Things we gotta do
 
