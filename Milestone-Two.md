@@ -1,7 +1,7 @@
 ## Step 5.1 - Baseline
 Validation for choosing the threshold, test for final reporting.
 
-For the verifier, larger values indicate more likely same-person pairs.
+For the verifier, smaller values indicate more likely same-person pairs.
 
 ## 5.2 - decide the threshold
 David's best guess is that this threshold is for the model, given the model outputs a similarity score of sorts.
